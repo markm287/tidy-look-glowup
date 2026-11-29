@@ -14,6 +14,7 @@ import { Route as McpRouteImport } from './routes/mcp'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SoftlaunchRouteImport } from './routes/softlaunch'
 import { Route as SoftopeningRouteImport } from './routes/softopening'
+import { Route as VippolicyRouteImport } from './routes/vippolicy'
 import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
 
 const IndexRoute = IndexRouteImport.update({
@@ -41,6 +42,11 @@ const SoftopeningRoute = SoftopeningRouteImport.update({
   path: '/softopening',
   getParentRoute: () => rootRouteImport,
 } as any)
+const VippolicyRoute = VippolicyRouteImport.update({
+  id: '/vippolicy',
+  path: '/vippolicy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const Char91DotwellKnownChar93OauthProtectedResourceRoute =
   Char91DotwellKnownChar93OauthProtectedResourceRouteImport.update({
     id: '/.well-known/oauth-protected-resource',
@@ -54,6 +60,7 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/softlaunch': typeof SoftlaunchRoute
   '/softopening': typeof SoftopeningRoute
+  '/vippolicy': typeof VippolicyRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
 }
 export interface FileRoutesByTo {
@@ -62,6 +69,7 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/softlaunch': typeof SoftlaunchRoute
   '/softopening': typeof SoftopeningRoute
+  '/vippolicy': typeof VippolicyRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
 }
 export interface FileRoutesById {
@@ -71,6 +79,7 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/softlaunch': typeof SoftlaunchRoute
   '/softopening': typeof SoftopeningRoute
+  '/vippolicy': typeof VippolicyRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
 }
 export interface FileRouteTypes {
@@ -81,6 +90,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/softlaunch'
     | '/softopening'
+    | '/vippolicy'
     | '/.well-known/oauth-protected-resource'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -89,6 +99,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/softlaunch'
     | '/softopening'
+    | '/vippolicy'
     | '/.well-known/oauth-protected-resource'
   id:
     | '__root__'
@@ -97,6 +108,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/softlaunch'
     | '/softopening'
+    | '/vippolicy'
     | '/.well-known/oauth-protected-resource'
   fileRoutesById: FileRoutesById
 }
@@ -106,6 +118,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SoftlaunchRoute: typeof SoftlaunchRoute
   SoftopeningRoute: typeof SoftopeningRoute
+  VippolicyRoute: typeof VippolicyRoute
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
 }
 
@@ -146,6 +159,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SoftopeningRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/vippolicy': {
+      id: '/vippolicy'
+      path: '/vippolicy'
+      fullPath: '/vippolicy'
+      preLoaderRoute: typeof VippolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/.well-known/oauth-protected-resource': {
       id: '/.well-known/oauth-protected-resource'
       path: '/.well-known/oauth-protected-resource'
@@ -162,6 +182,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SoftlaunchRoute: SoftlaunchRoute,
   SoftopeningRoute: SoftopeningRoute,
+  VippolicyRoute: VippolicyRoute,
   Char91DotwellKnownChar93OauthProtectedResourceRoute:
     Char91DotwellKnownChar93OauthProtectedResourceRoute,
 }
