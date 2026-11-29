@@ -4,7 +4,7 @@ import { createFileRoute } from "@tanstack/react-router";
 const HTML = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>VIP Membership Policy | Radiance Med Spa</title>
+<title>VIP Membership &amp; GLP-1/Peptide Policy | Radiance Med Spa</title>
 <link rel="icon" href="/favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -122,6 +122,12 @@ footer{margin-top:48px;font-size:.85rem;color:#5a6566;border-top:1px solid #B5C8
           <p>Radiance Med Spa may cancel a VIP plan for abuse of policy, chargebacks, or conduct inconsistent with our code of conduct, with written notice. Your information is handled in accordance with our privacy policy and applicable Pennsylvania and federal regulations, including HIPAA, and is never sold or shared for third-party marketing without your written consent. We may amend these terms with at least 30 days' email notice; continued participation after the effective date constitutes acceptance.</p>
         </div>
           </div>
+<h2>GLP-1 &amp; peptide program policy</h2>
+<div class="vip-policy-grid">
+<div class="vip-policy-item"><h3>Program pricing</h3><p>GLP-1 — Semaglutide: $250 / month. GLP-1 — Tirzepatide: $350 / month. Peptide Protocol: from $200 to $2,075 / month/course, individualized.</p></div>
+<div class="vip-policy-item"><h3>What's included</h3><p>Includes all necessary visits, medication, injection supplies, and shipping; price stays the same if the dose changes. Billed monthly until cancelled.</p></div>
+<div class="vip-policy-item"><h3>VIP benefits</h3><p>VIP discounts do not apply to weight management or peptide programs. Banked VIP credits may be used toward these programs at full price.</p></div>
+</div>
 <div class="sign"><div>VIP signature &amp; date</div><div>Radiance team member &amp; date</div></div>
 <footer>Radiance Med Spa · 154 Franklin Farm Lane, Chambersburg, PA 17202 · (717) 423-1799 · <a href="mailto:contact@radiancepa.com">contact@radiancepa.com</a><br>Radiance Med Spa, PLLC is not associated with any other health care system or any other business entity.</footer>
 </main></body></html>`;
