@@ -128,7 +128,6 @@ footer{margin-top:48px;font-size:.85rem;color:#5a6566;border-top:1px solid #B5C8
 <div class="vip-policy-item"><h3>What's included</h3><p>Includes all necessary visits, medication, injection supplies, and shipping; price stays the same if the dose changes. Billed monthly until cancelled.</p></div>
 <div class="vip-policy-item"><h3>VIP benefits</h3><p>VIP discounts do not apply to weight management or peptide programs. Banked VIP credits may be used toward these programs at full price.</p></div>
 </div>
-<div class="sign"><div>VIP signature &amp; date</div><div>Radiance team member &amp; date</div></div>
 <footer>Radiance Med Spa · 154 Franklin Farm Lane, Chambersburg, PA 17202 · (717) 423-1799 · <a href="mailto:contact@radiancepa.com">contact@radiancepa.com</a><br>Radiance Med Spa, PLLC is not associated with any other health care system or any other business entity.</footer>
 </main></body></html>`;
 
