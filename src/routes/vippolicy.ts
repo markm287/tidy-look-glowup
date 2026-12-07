@@ -89,6 +89,7 @@ footer{margin-top:48px;font-size:.85rem;color:#5a6566;border-top:1px solid #B5C8
         </ul>
         <p class="tier-note">Best for: full-service aesthetic clients who visit 2–3x per month.</p>
       </div>
+    </div>
 
         <section class="vip-policy" aria-labelledby="vip-policy-title">
           <h2>VIP program terms <small class="vip-policy-date">Effective November 29, 2026</small></h2>
@@ -122,6 +123,7 @@ footer{margin-top:48px;font-size:.85rem;color:#5a6566;border-top:1px solid #B5C8
           <p>Radiance Med Spa may cancel a VIP plan for abuse of policy, chargebacks, or conduct inconsistent with our code of conduct, with written notice. Your information is handled in accordance with our privacy policy and applicable Pennsylvania and federal regulations, including HIPAA, and is never sold or shared for third-party marketing without your written consent. We may amend these terms with at least 30 days' email notice; continued participation after the effective date constitutes acceptance.</p>
         </div>
           </div>
+        </section>
 <h2>GLP-1 &amp; peptide program policy</h2>
 <div class="vip-policy-grid">
 <div class="vip-policy-item"><h3>Program pricing</h3><p>GLP-1 — Semaglutide: $250 / month. GLP-1 — Tirzepatide: $350 / month. Peptide Protocol: from $200 to $2,075 / month/course, individualized.</p></div>
