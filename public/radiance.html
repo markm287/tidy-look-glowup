@@ -3713,9 +3713,8 @@ body { font-weight: 400; }
     if (event.target === this) closePackageTerms();
   });
 
-  /* ── Gift cards pop-up: once per week, home page only ── */
-  const GIFT_POPUP_KEY = 'radianceGiftPopupAt';
-  const GIFT_POPUP_INTERVAL = 7 * 24 * 60 * 60 * 1000;
+  /* ── Gift cards pop-up: once per visit, home page only ── */
+  const GIFT_POPUP_KEY = 'radianceGiftPopupSession';
 
   function openGiftPopup() {
     const dialog = document.getElementById('gift-popup');
@@ -3733,8 +3732,7 @@ body { font-weight: 400; }
 
   function giftPopupSeen() {
     try {
-      const last = Number(window.localStorage.getItem(GIFT_POPUP_KEY) || 0);
-      return last > 0 && (Date.now() - last) < GIFT_POPUP_INTERVAL;
+      return window.sessionStorage.getItem(GIFT_POPUP_KEY) === '1';
     } catch (error) {
       return false;
     }
@@ -3742,7 +3740,7 @@ body { font-weight: 400; }
 
   function markGiftPopupSeen() {
     try {
-      window.localStorage.setItem(GIFT_POPUP_KEY, String(Date.now()));
+      window.sessionStorage.setItem(GIFT_POPUP_KEY, '1');
     } catch (error) {
       /* storage unavailable: the pop-up still shows this visit */
     }
