@@ -111,6 +111,11 @@ function Index() {
           Grand opening December 12, 2026. A $50 provider consultation, fully credited toward any
           service booked at or after the visit, is required prior to any treatment.
         </p>
+        <h2>Gift cards</h2>
+        <p>
+          Radiance gift cards are available — call (717) 423-1799 or ask at the
+          front desk for details.
+        </p>
         <h2>Business hours</h2>
         <ul>
           <li>Monday: 9:00 AM – 4:00 PM</li>

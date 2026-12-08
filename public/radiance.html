@@ -1342,6 +1342,94 @@ site-footer {
 #page-home .contact-item-value,
 #page-home .contact-item-value a { color: var(--pearl); }
 
+/* ── Gift cards spot ── */
+#page-home .gift-band {
+  background: var(--ink);
+  border-top: 1px solid rgba(242,239,226,0.1);
+  padding: 72px 40px;
+}
+#page-home .gift-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
+  align-items: center;
+  gap: 48px;
+}
+#page-home .gift-band .section-eyebrow { color: var(--gold-lt); }
+#page-home .gift-band .section-title { color: var(--pearl); }
+#page-home .gift-band .section-title em { color: var(--gold-lt); }
+#page-home .gift-desc {
+  color: var(--mist);
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 560px;
+  margin: 16px 0 0;
+}
+#page-home .gift-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-top: 28px;
+}
+#page-home .gift-note { color: var(--mist); font-size: 13px; }
+#page-home .gift-card {
+  position: relative;
+  aspect-ratio: 1.586;
+  border-radius: 18px;
+  padding: 26px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--ink) 78%);
+  border: 1px solid rgba(242,239,226,0.22);
+  box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+  overflow: hidden;
+}
+#page-home .gift-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 82% 18%, rgba(242,239,226,0.22), transparent 55%);
+  pointer-events: none;
+}
+#page-home .gift-card-brand {
+  position: relative;
+  z-index: 1;
+  font-family: 'Hunter', 'Cormorant Garamond', serif;
+  font-size: 12px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--pearl);
+}
+#page-home .gift-card-chip {
+  position: absolute;
+  z-index: 1;
+  left: 28px;
+  top: 50%;
+  width: 46px;
+  height: 34px;
+  border-radius: 7px;
+  transform: translateY(-50%);
+  background: linear-gradient(160deg, var(--brass), rgba(201,162,75,0.45));
+  border: 1px solid rgba(242,239,226,0.35);
+}
+#page-home .gift-card-value {
+  position: relative;
+  z-index: 1;
+  font-family: 'Hunter', 'Cormorant Garamond', serif;
+  font-size: clamp(22px, 3vw, 34px);
+  font-weight: 300;
+  font-style: italic;
+  color: var(--pearl);
+}
+@media (max-width: 960px) {
+  #page-home .gift-band { padding: 48px 20px; }
+  #page-home .gift-inner { grid-template-columns: 1fr; gap: 32px; }
+  #page-home .gift-card { max-width: 420px; }
+}
+
 @media (max-width: 960px) {
   #page-home .bento-wrap { padding: 20px; }
   #page-home .bento { grid-template-columns: repeat(8, 1fr); gap: 10px; }
@@ -2251,6 +2339,25 @@ body { font-weight: 400; }
           <h3>Transparent Pricing</h3>
           <p>Clear, defined pricing with no hidden fees. Our VIP tiers offer consistent savings across every service for clients who visit regularly.</p>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="gift-band">
+    <div class="gift-inner">
+      <div class="gift-copy">
+        <p class="section-eyebrow">Gifts</p>
+        <h2 class="section-title">Give the gift of <em>radiance.</em></h2>
+        <p class="gift-desc">Radiance gift cards are now available — a thoughtful way to share physician-overseen aesthetic care with someone you love, or to treat yourself.</p>
+        <div class="gift-actions">
+          <a class="btn-primary" href="tel:7174231799">Ask About Gift Cards</a>
+          <span class="gift-note">Call (717) 423-1799 or ask at the front desk.</span>
+        </div>
+      </div>
+      <div class="gift-card" role="img" aria-label="Radiance Med Spa gift card">
+        <span class="gift-card-brand">Radiance Med Spa</span>
+        <span class="gift-card-chip"></span>
+        <span class="gift-card-value">Gift Card</span>
       </div>
     </div>
   </div>
@@ -3478,7 +3585,7 @@ body { font-weight: 400; }
 
   /* Reveal just inside the scroll viewport so entrances remain visible and gentle. */
   const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const revealSel = '.tile, .bento-intro, .why-item, .about-section, .section-title, .about-hero > *, .contact-band > *, .diff-card, .provider-card, .tier-card, .plan-card, .approach-item, .service-card, .value-cell, .price-row, .pkg-card, .booster-cell, .location-info, .photo-band';
+  const revealSel = '.tile, .bento-intro, .why-item, .gift-inner > *, .about-section, .section-title, .about-hero > *, .contact-band > *, .diff-card, .provider-card, .tier-card, .plan-card, .approach-item, .service-card, .value-cell, .price-row, .pkg-card, .booster-cell, .location-info, .photo-band';
   const io = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (!entry.isIntersecting) return;

@@ -29,6 +29,8 @@ export const practice = {
     "A provider consultation ($50, fully credited toward any service booked at or after the visit) is required prior to any treatment.",
   cancellationPolicy:
     "All appointments: cancel or reschedule at least 48 hours in advance. Cancellations made less than 48 hours before an appointment incur a $50 fee.",
+  giftCards:
+    "Radiance gift cards are available. Call (717) 423-1799 or ask at the front desk for details.",
   founderVipOffer:
     "The first 20 VIPs receive an additional discount. Ask the Radiance Med Spa team for details.",
   vip: [

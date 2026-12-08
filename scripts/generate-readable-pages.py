@@ -32,7 +32,7 @@ for key, (title, description) in sections.items():
     if original is None:
         raise RuntimeError(f'Missing section: {key}')
     section = BeautifulSoup(str(original), 'html.parser')
-    for item in section.select('button, iframe, svg, .photo-band, .tier-divider, .provider-divider, .pricing-tabs, .deco-fan'):
+    for item in section.select('button, iframe, svg, .photo-band, .gift-card, .tier-divider, .provider-divider, .pricing-tabs, .deco-fan'):
         item.decompose()
     for image in section.select('img'):
         image.decompose()
