@@ -113,8 +113,11 @@ function Index() {
         </p>
         <h2>Gift cards</h2>
         <p>
-          Radiance gift cards are available — call (717) 423-1799 or ask at the
-          front desk for details.
+          Radiance gift cards are available online at{" "}
+          <a href="https://radiance-med-spa.portal.podium.com">
+            radiance-med-spa.portal.podium.com
+          </a>{" "}
+          and in person at the practice — call (717) 423-1799 with questions.
         </p>
         <h2>Business hours</h2>
         <ul>

@@ -1374,6 +1374,14 @@ site-footer {
   margin-top: 28px;
 }
 #page-home .gift-note { color: var(--mist); font-size: 13px; }
+#page-home .gift-actions .btn-outline {
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+  color: var(--pearl);
+  border: 1px solid rgba(242,239,226,0.35);
+}
+#page-home .gift-actions .btn-outline:hover { border-color: var(--yarmouth); color: var(--yarmouth); }
 #page-home .gift-card {
   position: relative;
   aspect-ratio: 1.586;
@@ -1428,6 +1436,10 @@ site-footer {
   #page-home .gift-band { padding: 48px 20px; }
   #page-home .gift-inner { grid-template-columns: 1fr; gap: 32px; }
   #page-home .gift-card { max-width: 420px; }
+  #page-home .gift-actions { flex-direction: column; align-items: stretch; gap: 12px; }
+  #page-home .gift-actions .btn-primary,
+  #page-home .gift-actions .btn-outline { width: 100%; }
+  #page-home .gift-note { margin-top: 4px; }
 }
 
 @media (max-width: 960px) {
@@ -2350,8 +2362,9 @@ body { font-weight: 400; }
         <h2 class="section-title">Give the gift of <em>radiance.</em></h2>
         <p class="gift-desc">Radiance gift cards are now available — a thoughtful way to share physician-overseen aesthetic care with someone you love, or to treat yourself.</p>
         <div class="gift-actions">
-          <a class="btn-primary" href="tel:7174231799">Ask About Gift Cards</a>
-          <span class="gift-note">Call (717) 423-1799 or ask at the front desk.</span>
+          <a class="btn-primary" href="https://radiance-med-spa.portal.podium.com" target="_blank" rel="noopener">Buy Online</a>
+          <a class="btn-outline" href="tel:7174231799">Call (717) 423-1799</a>
+          <span class="gift-note">Also available at the front desk.</span>
         </div>
       </div>
       <div class="gift-card" role="img" aria-label="Radiance Med Spa gift card">
