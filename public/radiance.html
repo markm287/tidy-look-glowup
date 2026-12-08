@@ -1442,6 +1442,147 @@ site-footer {
   #page-home .gift-note { margin-top: 4px; }
 }
 
+/* ── Gift cards pop-up ── */
+.gift-popup {
+  width: min(540px, calc(100% - 32px));
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--yarmouth);
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--pearl);
+  box-shadow: 0 24px 80px rgba(0,0,0,0.45);
+}
+.gift-popup::backdrop { background: rgba(10,18,18,0.78); }
+.gift-popup-inner {
+  position: relative;
+  padding: 42px 38px 34px;
+  text-align: center;
+  animation: giftPop 0.45s ease both;
+}
+@keyframes giftPop {
+  from { opacity: 0; transform: translateY(14px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gift-popup-inner { animation: none; }
+}
+.gift-popup-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid var(--yarmouth);
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--pearl);
+  font: 400 26px/1 'Nunito', sans-serif;
+  cursor: pointer;
+}
+.gift-popup-close:hover { color: var(--gold-lt); border-color: var(--gold-lt); }
+.gift-popup-close:focus-visible { outline: 2px solid var(--gold-lt); outline-offset: 3px; }
+.gift-popup-card {
+  position: relative;
+  width: 230px;
+  max-width: 100%;
+  aspect-ratio: 1.586;
+  margin: 0 auto 24px;
+  border-radius: 16px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(135deg, var(--gold) 0%, var(--ink) 78%);
+  border: 1px solid rgba(242,239,226,0.22);
+  box-shadow: 0 20px 46px rgba(0,0,0,0.35);
+  overflow: hidden;
+}
+.gift-popup-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 82% 18%, rgba(242,239,226,0.22), transparent 55%);
+  pointer-events: none;
+}
+.gift-popup-card .gift-card-brand,
+.gift-popup-card .gift-card-chip,
+.gift-popup-card .gift-card-value { position: relative; z-index: 1; }
+.gift-popup-card .gift-card-brand {
+  font-family: 'Hunter', 'Cormorant Garamond', serif;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--pearl);
+}
+.gift-popup-card .gift-card-chip {
+  position: absolute;
+  left: 22px;
+  top: 50%;
+  width: 38px;
+  height: 28px;
+  border-radius: 6px;
+  transform: translateY(-50%);
+  background: linear-gradient(160deg, var(--brass), rgba(201,162,75,0.45));
+  border: 1px solid rgba(242,239,226,0.35);
+}
+.gift-popup-card .gift-card-value {
+  font-family: 'Hunter', 'Cormorant Garamond', serif;
+  font-size: 24px;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--pearl);
+}
+.gift-popup-eyebrow {
+  color: var(--gold-lt);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.gift-popup-title {
+  font-family: 'Hunter', serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: var(--pearl);
+  margin: 10px 0 0;
+}
+.gift-popup-title em { color: var(--gold-lt); }
+.gift-popup-desc {
+  color: var(--mist);
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 14px auto 0;
+  max-width: 400px;
+}
+.gift-popup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 26px;
+}
+.gift-popup-actions .btn-outline {
+  display: inline-block;
+  text-decoration: none;
+  text-align: center;
+  color: var(--pearl);
+  border: 1px solid rgba(242,239,226,0.35);
+}
+.gift-popup-actions .btn-outline:hover { border-color: var(--yarmouth); color: var(--yarmouth); }
+.gift-popup-note { color: var(--mist); font-size: 13px; margin: 16px 0 0; }
+@media (max-width: 560px) {
+  .gift-popup-inner { padding: 34px 20px 26px; }
+  .gift-popup-title { font-size: 25px; }
+  .gift-popup-actions { flex-direction: column; align-items: stretch; gap: 12px; }
+  .gift-popup-actions .btn-primary,
+  .gift-popup-actions .btn-outline { width: 100%; }
+}
+
 @media (max-width: 960px) {
   #page-home .bento-wrap { padding: 20px; }
   #page-home .bento { grid-template-columns: repeat(8, 1fr); gap: 10px; }
@@ -3422,6 +3563,25 @@ body { font-weight: 400; }
 </div>
 
 
+<dialog class="gift-popup" id="gift-popup" aria-labelledby="gift-popup-title">
+  <div class="gift-popup-inner">
+    <button class="gift-popup-close" type="button" aria-label="Close gift cards notice" onclick="closeGiftPopup()">&times;</button>
+    <div class="gift-popup-card" role="img" aria-label="Radiance Med Spa gift card">
+      <span class="gift-card-brand">Radiance Med Spa</span>
+      <span class="gift-card-chip"></span>
+      <span class="gift-card-value">Gift Card</span>
+    </div>
+    <p class="gift-popup-eyebrow">Gifts</p>
+    <h2 class="gift-popup-title" id="gift-popup-title">Give the gift of <em>radiance.</em></h2>
+    <p class="gift-popup-desc">Radiance gift cards are now available — a thoughtful way to share physician-overseen aesthetic care with someone you love, or to treat yourself.</p>
+    <div class="gift-popup-actions">
+      <a class="btn-primary" href="https://radiance-med-spa.portal.podium.com" target="_blank" rel="noopener">Buy Online</a>
+      <a class="btn-outline" href="tel:7174231799">Call (717) 423-1799</a>
+    </div>
+    <p class="gift-popup-note">Also available at the front desk.</p>
+  </div>
+</dialog>
+
 </main>
 
 <!-- ══════════════ FOOTER ══════════════ -->
@@ -3537,6 +3697,54 @@ body { font-weight: 400; }
     if (event.target === this) closePackageTerms();
   });
 
+  /* ── Gift cards pop-up: once per week, home page only ── */
+  const GIFT_POPUP_KEY = 'radianceGiftPopupAt';
+  const GIFT_POPUP_INTERVAL = 7 * 24 * 60 * 60 * 1000;
+
+  function openGiftPopup() {
+    const dialog = document.getElementById('gift-popup');
+    if (dialog && !dialog.open) dialog.showModal();
+  }
+
+  function closeGiftPopup() {
+    const dialog = document.getElementById('gift-popup');
+    if (dialog && dialog.open) dialog.close();
+  }
+
+  document.getElementById('gift-popup')?.addEventListener('click', function(event) {
+    if (event.target === this) closeGiftPopup();
+  });
+
+  function giftPopupSeen() {
+    try {
+      const last = Number(window.localStorage.getItem(GIFT_POPUP_KEY) || 0);
+      return last > 0 && (Date.now() - last) < GIFT_POPUP_INTERVAL;
+    } catch (error) {
+      return false;
+    }
+  }
+
+  function markGiftPopupSeen() {
+    try {
+      window.localStorage.setItem(GIFT_POPUP_KEY, String(Date.now()));
+    } catch (error) {
+      /* storage unavailable: the pop-up still shows this visit */
+    }
+  }
+
+  function maybeShowGiftPopup() {
+    /* A hash means a readable section page embedded this site: keep that copy clean. */
+    if (window.location.hash) return;
+    const home = document.getElementById('page-home');
+    if (!home || !home.classList.contains('active')) return;
+    if (giftPopupSeen()) return;
+    if (document.querySelector('dialog[open]')) return;
+    markGiftPopupSeen();
+    openGiftPopup();
+  }
+
+  window.setTimeout(maybeShowGiftPopup, 1200);
+
   function showPTab(id, btn) {
     document.querySelectorAll('.ptab-content').forEach(t => t.classList.remove('active'));
     document.querySelectorAll('.ptab-btn').forEach(b => b.classList.remove('active'));
@@ -3629,6 +3837,7 @@ body { font-weight: 400; }
   const originalShowPage = window.showPage;
   window.showPage = function(name) {
     originalShowPage(name);
+    if (name !== 'home') closeGiftPopup();
     prepareReveals();
   };
   const originalShowPTab = window.showPTab;
