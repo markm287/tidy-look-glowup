@@ -114,8 +114,8 @@ function Index() {
         <h2>Gift cards</h2>
         <p>
           Radiance gift cards are available online at{" "}
-          <a href="https://radiance-med-spa.portal.podium.com">
-            radiance-med-spa.portal.podium.com
+          <a href="https://radiance-med-spa.portal.podium.com/locations/01a0a6d8-ca6f-78e8-ba2b-a7b960b2a657/gift-cards">
+            radiance-med-spa.portal.podium.com/locations/01a0a6d8-ca6f-78e8-ba2b-a7b960b2a657/gift-cards
           </a>{" "}
           and in person at the practice — call (717) 423-1799 with questions.
         </p>

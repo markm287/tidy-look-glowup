@@ -30,7 +30,7 @@ export const practice = {
   cancellationPolicy:
     "All appointments: cancel or reschedule at least 48 hours in advance. Cancellations made less than 48 hours before an appointment incur a $50 fee.",
   giftCards:
-    "Radiance gift cards are available online at https://radiance-med-spa.portal.podium.com and in person at the practice. Call (717) 423-1799 with questions.",
+    "Radiance gift cards are available online at https://radiance-med-spa.portal.podium.com/locations/01a0a6d8-ca6f-78e8-ba2b-a7b960b2a657/gift-cards and in person at the practice. Call (717) 423-1799 with questions.",
   founderVipOffer:
     "The first 20 VIPs receive an additional discount. Ask the Radiance Med Spa team for details.",
   vip: [
