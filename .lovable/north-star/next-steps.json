@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "run_id": "01a289e9-c1bd-7092-876a-74d53bd70cbe",
+  "refreshed_at": "2026-12-18T16:10:58.307527725Z",
+  "nudged_at": "2026-12-18T16:08:43.406Z",
+  "period": "December 11 to December 18, 2026",
+  "window": {
+    "from": "2026-12-11",
+    "to": "2026-12-18",
+    "visits": 428
+  },
+  "reports": [],
+  "steps": [
+    {
+      "id": "invite-patient-google-reviews",
+      "lane": "reach",
+      "title": "Ask treated patients for Google reviews",
+      "status": "open",
+      "problem": "Few local clients find the spa through Google reviews yet",
+      "cause": "The likely cause is that the Google listing has few or no reviews from patients treated since the December 12 grand opening.",
+      "kind": "change",
+      "source": "growth",
+      "cta": "Invite patients to review",
+      "change": "Send recent patients a short note asking for an honest Google review, so searchers see real results.",
+      "message": "Help me invite patients we have treated since the December 12 grand opening to leave honest, unincentivized reviews on our Google Business Profile, and check that the listing's booking link, hours and opening date match the site. Draft a short message I can send them, and ask me how I usually contact patients. Google search brought 137 of 428 visits last week. Step invite-patient-google-reviews in .lovable/north-star/next-steps.json.",
+      "journey_step": "Opened the site",
+      "context": "Visits Dec 11-18, 2026 (not bots): 428; 0 looked automated. do not propose reclaiming the listing. Google Business Profile is an unlinked connector pick that could help. Skill: marketing."
+    },
+    {
+      "id": "count-booking-button-taps",
+      "lane": "measurement",
+      "title": "Count taps on the booking buttons",
+      "status": "open",
+      "why": "None of the 428 visits' taps on Book Now or Book a Consultation are counted.",
+      "problem": "You can't see how many visitors head to the booking page",
+      "cause": "Every Book Now, Book a Consultation, call and gift card button sits inside the embedded site page, so no tap on them is recorded.",
+      "kind": "instrumentation",
+      "source": "user-behavior",
+      "cta": "Count booking button taps",
+      "change": "Record each tap on Book Now, Book a Consultation, call and Buy Online, so you see who heads to book.",
+      "message": "Count every tap on the Book Now and Book a Consultation buttons, the phone link and the gift card Buy Online buttons across the whole site, including the mobile menu and the bottom booking bar. Right now no tap on these is recorded at all, because the whole site loads inside an embedded page, so I can't see how many of last week's 428 visits headed to our Podium booking page. Also tell me whether Podium can report completed bookings back. Step count-booking-button-taps in .lovable/north-star/next-steps.json.",
+      "context": "Visits Dec 11-18, 2026 (not bots): 428, each one page view, almost all on /; 0 looked automated. Click data: 0 clicks recorded in the week, and no project events exist. The home route renders the full site from public/radiance.html in an iframe; the analytics script is on the parent page only, so taps inside the iframe are not captured. Booking links (Podium portal) appear in the desktop nav, mobile nav, menu, hero tile, several Book a Consultation buttons, the contact section text link and the bottom book bar; gift card Buy Online buttons too. Bookings complete on Podium, outside the app. Skill: user-app-events-instrumentation."
+    },
+    {
+      "id": "fix-home-page-load-error",
+      "lane": "polish",
+      "title": "Fix the error when the home page loads",
+      "status": "open",
+      "why": "332 of 428 visits hit an error as the home page loads.",
+      "problem": "Most visitors hit an error while the home page loads",
+      "cause": "The likely cause is that the page built on the server differs from the one built in the browser, so the browser rebuilds it and may load the site twice.",
+      "kind": "change",
+      "source": "user-behavior",
+      "cta": "Fix the page load error",
+      "change": "Make the home page match between server and browser, so the site loads once without the error.",
+      "message": "Fix the error that 332 of 428 visits hit last week as the home page loads: a React hydration mismatch (Minified React error #418). Find what differs between the server-rendered and browser-rendered home page and make them match, so the embedded site isn't rebuilt or reloaded. Step fix-home-page-load-error in .lovable/north-star/next-steps.json.",
+      "journey_step": "Opened the site",
+      "context": "Runtime errors Dec 11-18, 2026: 'Minified React error #418' in 332 visits of 428 non-bot visits; other errors (extension and webview messages, 4 visits each; Network error, 2) look like browser or extension noise. 0 visits looked automated. The error has no stack trace in the data; the cause is likely, not confirmed. The home route (src/routes/index.tsx) renders an inline style block, a visually hidden summary and an iframe of /radiance.html."
+    }
+  ]
+}
