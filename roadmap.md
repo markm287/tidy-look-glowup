@@ -1,6 +1,6 @@
 # Current tasks
 - [x] Draft an honest, unincentivized Google review invitation tailored for Podium texts.
-- [ ] Finish the Google Business Profile comparison: booking link and weekday hours verified, review link obtained; awaiting the owner’s confirmation of November 16 first opening versus December 12 grand opening. First-Saturday hours starting February 2027 are not listed.
+- [x] Finish the Google Business Profile comparison: booking link and weekday hours verified, review link obtained; owner confirmed November 16 first customer day and December 12 grand opening. Keep Google’s opening date unchanged. First-Saturday hours starting February 2027 are not listed; no listing edits or invitations sent.
 - [x] Remove the supervision note under Providers and the word physician-dispensed before PCA Skin and Doctor Babor PRO in About; checked on desktop.
 - [x] Remove the treatment costs & consultation section from Treatments, the assistant-readable text copy, and the generated readable pages.
 - [x] Add a concise current-cost and consultation explanation to Treatments and synchronize readable content; checked on desktop and phone.
