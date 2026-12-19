@@ -1,4 +1,6 @@
 # Current tasks
+- [x] Draft an honest, unincentivized Google review invitation tailored for Podium texts.
+- [ ] Check the existing Google Business Profile booking link, hours, opening date and review link; awaiting access to the profile.
 - [x] Remove the supervision note under Providers and the word physician-dispensed before PCA Skin and Doctor Babor PRO in About; checked on desktop.
 - [x] Remove the treatment costs & consultation section from Treatments, the assistant-readable text copy, and the generated readable pages.
 - [x] Add a concise current-cost and consultation explanation to Treatments and synchronize readable content; checked on desktop and phone.
